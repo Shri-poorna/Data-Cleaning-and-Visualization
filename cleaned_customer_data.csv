@@ -1,0 +1,501 @@
+id,batch_id,customer_code,first_name,last_name,email,phone,country_raw,signup_date_text,last_order_text,age_raw,credit_limit_text,tags_raw,status_raw_active,status_raw_actv,status_raw_closed,status_raw_inactive
+1,4,C-937,chandler,herman,,(242) 823-6079,germany,,,28.0,2931.28,prospect,1,0,0,0
+2,5,C-091,eda,,,(247) 395-0555,germany,,,64.0,5381.06,vip,0,0,0,1
+3,19,C-310,elfrieda,von,elfrieda.von89@example.org,(413) 859-0875,united states,,,85.0,8763.49,do-not-call churn,0,0,0,1
+4,19,C-085,jordan,hoppe,jordan.hoppe@example.org,,germany,,,113.0,6642.84,churn,1,0,0,0
+5,20,C-436,annamae,pagac,annamae.pagac36@example.net,(668) 550-3820,united states,,,96.0,5029.09,lead do-not-call,0,0,0,1
+6,11,C-011,ethyl,bogan,ethyl.bogan76@example.net,(595) 536-4965,france,2013-01-01,,64.0,6530.49,b2b newsletter wholesale,1,0,0,0
+7,6,C-000,jacquelyn,blanda,jacquelyn_blanda55@example.com,(222) 630-0384,germany,,,64.0,6385.47,news-letter partner,1,0,0,0
+8,2,C-321,verdie,renner,verdie.renner@example.org,(240) 215-6945,united states,,,33.0,1686.71,prospect churned,0,0,0,1
+9,2,C-029,bryant,wilkinson,bryant.wilkinson@example.com,(662) 774-0604,united states,,,20.0,3380.64,churn,1,0,0,0
+10,22,C-921,kaci,leffler,kaci_leffler88@example.org,(815) 527-4004,united states,,,81.0,6744.37,partner,1,0,0,0
+11,18,C-148,ethan,skiles,ethan.skiles53@example.net,,united states,,,23.0,4635.45,dnc,0,0,0,1
+12,23,C-109,annamarie,marks,annamarie_marks82@example.net,(772) 221-7186,united states,,,0.0,7288.49,prospect churn b2b,1,0,0,0
+13,4,C-461,russ,schowalter-lowe,,(474) 567-0678,germany,,,117.0,3740.87,dnc,1,0,0,0
+14,18,C-688,brad,wisoky,brad_wisoky80@example.com,(826) 655-9577,germany,,,103.0,4652.35,wholesale do-not-call prospect,1,0,0,0
+15,15,C-244,iliana,abbott,iliana.abbott44@example.org,(859) 583-7381,germany,,,64.0,4594.75,partner,1,0,0,0
+16,5,C-545,weston,bogan,weston.bogan20@example.com,(800) 376-3660,united states,,,64.0,589.59,wholesale churn,1,0,0,0
+17,18,C-929,horace,becker,horace.becker81@example.net,(400) 588-0234,united states,,,106.0,1758.38,do-not-call dnc,1,0,0,0
+18,8,C-795,aniya,schiller,aniya_schiller77@example.org,(788) 382-1192,germany,,2025-08-09,46.0,3333.86,wholesale,1,0,0,0
+19,1,C-792,pablo,beahan,pablo_beahan@example.net,(749) 529-1605,united states,,,16.0,540.15,prospect newsletter partner,1,0,0,0
+20,22,C-421,,auer,,(668) 418-1199,germany,,,64.0,515.38,wholesale partner b2b,1,0,0,0
+21,15,C-284,leone,dickinson,leone_dickinson53@example.net,(652) 611-6887,united states,,,64.0,9832.08,news-letter churn lead,0,0,1,0
+22,2,C-306,,connelly,,(558) 200-4539,united states,,2027-02-14,64.0,8885.47,b2b newsletter,1,0,0,0
+23,22,C-066,alan,schumm,alan_schumm10@example.net,(912) 518-1710,germany,2036-09-16,,119.0,2760.12,do-not-call,1,0,0,0
+24,24,C-690,winston,treutel,winston_treutel@example.org,,france,,,90.0,324.85,churned b2b,0,0,1,0
+25,7,C-279,rickey,stanton,rickey_stanton@example.org,(413) 213-9811,united states,,,92.0,2265.43,news-letter,1,0,0,0
+26,22,C-699,raymond,bernhard,raymond.bernhard@example.net,(847) 218-6404,germany,,,62.0,2059.77,churn lead news-letter,1,0,0,0
+27,23,C-985,trenton,ritchie,,(655) 780-0047,germany,,,74.0,7711.71,newsletter lead partner,1,0,0,0
+28,7,C-276,samson,littel-hauck,samson.littel-hauck64@example.net,(635) 711-2455,germany,,,55.0,312.6,newsletter churn,0,0,0,1
+29,20,C-491,evans,wuckert,evans.wuckert@example.net,(808) 337-8853,united states,,,31.0,4542.43,lead vip,1,0,0,0
+30,4,C-487,reilly,veum,reilly.veum@example.com,(700) 831-3461,germany,,,65.0,8052.08,do-not-call news-letter,1,0,0,0
+31,24,C-372,camilla,tromp-altenwerth,camilla.tromp-altenwerth@example.net,(336) 806-4325,germany,,,64.0,8476.64,news-letter lead prospect,0,0,0,1
+32,11,C-511,emely,jones,emely.jones96@example.org,(569) 786-8424,united states,,,64.0,1352.34,churn partner dnc,1,0,0,0
+33,17,C-799,berniece,hagenes,berniece.hagenes53@example.net,(652) 258-8722,united states,2020-03-19,,88.0,7617.54,vip churn b2b,0,0,0,1
+34,17,C-439,alfreda,green,alfreda.green59@example.com,(903) 692-1083,germany,,,27.0,4690.51,partner,0,0,0,1
+35,23,C-491,anne,leuschke,anne.leuschke@example.org,,germany,,,23.0,9482.31,churn,1,0,0,0
+36,3,C-378,,stracke,,,united states,,,64.0,7883.37,wholesale,0,0,1,0
+37,18,C-711,gerry,bogan,gerry_bogan44@example.net,(278) 647-8199,germany,,,45.0,1209.24,newsletter churned,1,0,0,0
+38,24,C-727,monroe,lind,monroe_lind22@example.com,(903) 506-4913,germany,,,64.0,9780.33,partner,0,0,0,1
+39,3,C-443,malvina,hoppe,malvina.hoppe74@example.net,(587) 728-7154,france,,,24.0,725.43,churn do-not-call,1,0,0,0
+40,21,C-325,roger,gutkowski,roger.gutkowski11@example.net,(225) 486-9673,germany,,,110.0,4733.46,churned,1,0,0,0
+41,14,C-939,simeon,ferry,simeon_ferry@example.com,,united states,,,44.0,6764.63,partner,0,0,0,1
+42,13,C-132,alejandra,goodwin,alejandra.goodwin61@example.org,(811) 350-6517,france,,2022-10-03,6.0,2842.06,wholesale news-letter,0,0,0,1
+43,3,C-859,,gerlach,,(262) 817-5908,germany,,,44.0,9585.64,b2b partner,1,0,0,0
+44,10,C-329,arlie,von,arlie.von5@example.net,(897) 575-6531,united states,,,94.0,9708.99,dnc do-not-call,0,0,1,0
+45,2,C-395,prince,johns,,(904) 810-6719,united states,,,117.0,9775.06,lead,1,0,0,0
+46,16,C-609,yessenia,boehm,,(247) 312-6493,united states,,,45.0,5530.93,churned,1,0,0,0
+47,10,C-240,,langworth,,(362) 407-0578,france,2000-09-07,,116.0,2641.89,churn dnc do-not-call,1,0,0,0
+48,14,C-128,,bosco,,(796) 730-0135,france,,,70.0,9496.73,newsletter,1,0,0,0
+49,2,C-918,sage,hodkiewicz,sage.hodkiewicz@example.com,(242) 663-2938,united states,,,79.0,631.11,partner,1,0,0,0
+50,12,C-997,keith,price,keith.price@example.com,(453) 493-1178,france,,,64.0,7582.92,churn wholesale b2b,0,0,0,1
+51,9,C-183,andrea,franecki,andrea_franecki7@example.com,(244) 435-2693,united states,,,92.0,8396.05,churned,0,0,1,0
+52,11,C-648,,rau,,(923) 834-4118,united states,,,10.0,6616.34,news-letter b2b,0,1,0,0
+53,10,C-244,keeley,bahringer,keeley_bahringer@example.com,,germany,,,22.0,4363.01,dnc churn wholesale,1,0,0,0
+54,5,C-622,bonita,kessler,bonita_kessler83@example.com,(820) 275-8313,germany,2061-05-05,,64.0,704.89,churned lead,1,0,0,0
+55,19,C-173,viva,,,(697) 795-9644,united states,,,70.0,198.55,do-not-call churned prospect,1,0,0,0
+56,18,C-702,deontae,jacobi,deontae_jacobi86@example.org,,france,,,27.0,8776.67,partner prospect churn,0,1,0,0
+57,16,C-624,jayde,brown,jayde.brown@example.net,(724) 944-5472,germany,,,95.0,2413.58,news-letter newsletter,1,0,0,0
+58,23,C-649,alvena,steuber,alvena_steuber79@example.com,(302) 455-1645,germany,,2027-12-23,118.0,4488.31,dnc news-letter churned,0,0,0,1
+59,18,C-492,americo,waelchi,americo_waelchi3@example.com,,germany,,,4.0,8624.19,dnc partner,1,0,0,0
+60,11,C-928,anne,okuneva,anne.okuneva72@example.net,(311) 701-4325,france,,,120.0,129.38,vip,1,0,0,0
+61,3,C-297,lacey,will,lacey.will@example.com,(994) 689-2743,france,,,9.0,5458.61,churned news-letter wholesale,1,0,0,0
+62,9,C-872,rowena,hills-nader,rowena.hills-nader@example.net,(882) 577-8714,united states,,,80.0,4052.44,dnc,0,0,1,0
+63,7,C-729,aurore,friesen,aurore_friesen67@example.net,(487) 415-8722,france,,,64.0,260.79,churned,0,0,0,1
+64,2,C-389,billie,ryan,billie.ryan@example.net,(597) 458-5653,france,,,106.0,6327.18,churned wholesale b2b,0,0,1,0
+65,9,C-446,haven,o'keefe,haven.okeefe7@example.org,,united states,,,47.0,6696.42,prospect,0,0,1,0
+66,5,C-674,eudora,collier,eudora.collier98@example.net,(356) 973-0174,france,,,34.0,3115.82,partner,1,0,0,0
+67,22,C-132,dee,weissnat,,(683) 828-9857,france,,,25.0,3507.26,wholesale lead,1,0,0,0
+68,15,C-186,evert,lockman,evert_lockman73@example.org,(414) 898-2658,united states,,,64.0,431.38,dnc,1,0,0,0
+69,18,C-543,orval,rolfson,orval.rolfson@example.net,(356) 339-3125,united states,,,64.0,393.49,churn,0,0,0,1
+70,5,C-116,brigitte,schimmel,brigitte.schimmel45@example.net,(418) 270-4198,france,,,38.0,8996.86,dnc newsletter wholesale,1,0,0,0
+71,15,C-273,cortez,bednar,cortez.bednar88@example.net,(970) 316-5928,united states,2072-09-26,,34.0,2547.75,partner churned,1,0,0,0
+72,21,C-684,nathanael,conroy,nathanael_conroy@example.org,(637) 221-3975,germany,,,116.0,368.94,vip,0,0,1,0
+73,2,C-107,kristy,dietrich,kristy.dietrich73@example.com,(310) 791-7246,germany,,,20.0,6052.89,news-letter,1,0,0,0
+74,23,C-088,aliyah,bechtelar,,(595) 887-5411,united states,,,9.0,1427.27,vip news-letter,1,0,0,0
+75,8,C-080,,moen,,(272) 786-2682,germany,,,8.0,5141.34,b2b,1,0,0,0
+76,15,C-158,rubye,gerlach,rubye.gerlach@example.org,(636) 996-6718,france,,,83.0,6998.76,prospect,1,0,0,0
+77,2,C-126,neha,bechtelar,neha.bechtelar@example.org,(483) 823-0258,germany,,,61.0,3545.47,newsletter,0,0,0,1
+78,19,C-638,sarina,davis,,(374) 418-5940,france,,,97.0,7051.67,vip,1,0,0,0
+79,17,C-291,izabella,welch,izabella_welch@example.org,(710) 386-7838,france,,,43.0,398.99,b2b do-not-call,1,0,0,0
+80,2,C-595,kelsi,hamill,kelsi_hamill@example.net,(835) 421-2001,germany,,,119.0,2723.88,vip b2b,1,0,0,0
+81,6,C-084,madelyn,bogan,madelyn_bogan@example.net,(770) 756-1310,united states,,,64.0,252.36,lead,0,0,1,0
+82,20,C-332,oda,bartoletti,,(259) 725-6134,france,,,95.0,7590.16,do-not-call prospect,1,0,0,0
+83,3,C-780,amiya,kiehn,,(873) 652-5126,germany,,,24.0,4232.98,lead vip b2b,0,0,0,1
+84,16,C-101,odessa,beatty,,,germany,,,103.0,1719.23,do-not-call,1,0,0,0
+85,22,C-704,jeramy,homenick,jeramy.homenick@example.net,(216) 640-2764,germany,,,59.0,8681.61,churned news-letter,1,0,0,0
+86,15,C-975,jerrell,terry,jerrell_terry13@example.com,(480) 235-9035,united states,,,31.0,10.41,b2b newsletter news-letter,0,1,0,0
+87,20,C-385,drake,pfeffer,drake_pfeffer77@example.net,(571) 714-5114,germany,,,92.0,4127.27,do-not-call dnc,0,0,0,1
+88,7,C-757,renee,keebler,renee_keebler@example.org,(956) 395-6580,united states,,,64.0,7653.76,churn lead partner,1,0,0,0
+89,12,C-149,carmel,fadel-lubowitz,carmel_fadel-lubowitz@example.net,(944) 698-0125,united states,,,95.0,4657.53,lead wholesale,0,0,0,1
+90,3,C-455,imani,kuhn,imani_kuhn@example.com,,united states,,,105.0,4947.91,lead,1,0,0,0
+91,5,C-276,carlo,legros,carlo.legros@example.org,,germany,,,32.0,9675.12,b2b,1,0,0,0
+92,18,C-801,frederique,rempel,frederique.rempel71@example.org,(724) 234-3145,france,,,65.0,9421.23,partner wholesale,0,0,1,0
+93,14,C-326,dillon,smith,dillon.smith49@example.org,(775) 313-9785,germany,,,79.0,600.72,do-not-call newsletter,1,0,0,0
+94,17,C-720,,,,(712) 243-0761,united states,,,64.0,7705.15,news-letter churn lead,1,0,0,0
+95,4,C-473,vincenza,hamill,vincenza.hamill@example.net,(504) 217-8475,united states,,,64.0,4473.26,vip,1,0,0,0
+96,12,C-242,lavina,hermann,lavina.hermann@example.org,(912) 567-9221,united states,,,44.0,6990.91,prospect wholesale news-letter,0,0,0,1
+97,19,C-583,cleta,schaden,cleta.schaden@example.com,(405) 526-0156,united states,,,26.0,50.43,news-letter partner churned,1,0,0,0
+98,4,C-835,marcelino,wunsch,marcelino_wunsch@example.net,(383) 636-4276,germany,,,103.0,6536.46,do-not-call vip dnc,1,0,0,0
+99,9,C-662,fern,wyman,fern_wyman10@example.com,,germany,,,20.0,9381.89,do-not-call newsletter,1,0,0,0
+100,13,C-881,fredy,o'reilly,fredy.oreilly28@example.com,(535) 684-5850,united states,,,79.0,993.89,newsletter vip wholesale,0,0,0,1
+101,12,C-645,roel,gottlieb,roel_gottlieb@example.net,(746) 384-6690,france,,2029-11-17,100.0,8138.03,dnc b2b,0,0,1,0
+102,20,C-259,katherine,yundt,katherine_yundt4@example.org,,united states,,,64.0,60.66,churn news-letter,0,0,0,1
+103,3,C-233,eileen,fadel-muller,eileen.fadel-muller@example.net,(628) 335-7245,germany,,,19.0,9711.37,newsletter do-not-call news-letter,0,0,0,1
+104,1,C-568,hardy,dare,hardy_dare@example.net,(256) 391-1605,united states,,,17.0,4318.46,b2b newsletter dnc,1,0,0,0
+105,8,C-133,dedrick,schulist,dedrick.schulist@example.org,(742) 516-5492,united states,,,64.0,3528.95,lead churned partner,0,0,0,1
+106,8,C-463,mafalda,harvey,mafalda_harvey@example.org,(980) 471-1339,united states,,,100.0,8381.97,dnc prospect newsletter,0,0,0,1
+107,4,C-410,kayleigh,welch,kayleigh.welch@example.org,(453) 817-2451,germany,,,79.0,4450.53,partner churned dnc,0,0,0,1
+108,15,C-657,ashtyn,nikolaus,ashtyn_nikolaus@example.org,,united states,,,85.0,755.72,vip churn,0,0,1,0
+109,1,C-623,valentina,cole,valentina.cole45@example.org,,germany,,,107.0,3478.74,churn,1,0,0,0
+110,10,C-269,quincy,wintheiser,,(864) 546-4869,united states,,,64.0,3847.28,churn wholesale,1,0,0,0
+111,8,C-685,rylee,king,rylee.king@example.com,(700) 237-3267,united states,,,75.0,7518.29,prospect wholesale,1,0,0,0
+112,16,C-401,elroy,schoen,elroy.schoen@example.net,(517) 282-1283,germany,,,14.0,5842.95,b2b,1,0,0,0
+113,15,C-499,shaun,hermann,,,germany,,,61.0,7655.48,b2b vip,1,0,0,0
+114,22,C-984,kaylin,hammes-flatley,kaylin.hammes-flatley@example.net,(293) 501-4611,germany,,,99.0,9830.03,churn,1,0,0,0
+115,20,C-380,nels,white,nels.white13@example.com,(808) 486-1531,germany,,,39.0,2163.05,churn wholesale do-not-call,0,0,0,1
+116,12,C-148,micaela,reichel,micaela_reichel@example.net,(757) 239-2687,united states,,,17.0,4043.46,news-letter,0,0,1,0
+117,24,C-908,marjorie,goldner,marjorie_goldner77@example.com,(676) 257-9552,united states,,,68.0,4185.97,b2b prospect churn,0,0,0,1
+118,6,C-062,jessy,kuvalis,jessy_kuvalis@example.org,(846) 499-8544,united states,,,110.0,489.05,prospect newsletter news-letter,0,0,1,0
+119,2,C-851,colin,hegmann,colin_hegmann@example.com,(900) 826-6027,france,,,64.0,4589.42,do-not-call,1,0,0,0
+120,9,C-374,ahmad,west,ahmad_west71@example.org,(340) 236-7562,united states,,,95.0,5829.96,churned b2b,1,0,0,0
+121,16,C-989,simone,grant,simone_grant92@example.org,(695) 466-5075,france,,,64.0,635.18,wholesale partner,0,0,1,0
+122,13,C-633,quentin,,,,france,,,36.0,3200.04,lead wholesale,0,0,0,1
+123,11,C-068,jesse,schulist,jesse_schulist72@example.com,(210) 223-7521,united states,,,29.0,8314.69,vip wholesale churned,1,0,0,0
+124,16,C-707,caesar,lueilwitz,caesar_lueilwitz12@example.org,(757) 639-4998,united states,2071-08-14,,93.0,4939.61,do-not-call news-letter newsletter,1,0,0,0
+125,19,C-991,dean,bailey,dean.bailey17@example.org,(312) 486-4697,germany,,,37.0,434.56,do-not-call,0,0,1,0
+126,2,C-842,guiseppe,romaguera,,(349) 226-4015,france,,,39.0,2740.84,churn vip,1,0,0,0
+127,23,C-405,shaun,bayer,shaun.bayer@example.org,(202) 971-6649,germany,,,72.0,2318.68,partner news-letter,1,0,0,0
+128,13,C-361,,lubowitz,,(784) 771-1554,germany,,,113.0,825.09,newsletter news-letter,1,0,0,0
+129,17,C-384,meggie,lowe,meggie.lowe@example.net,(271) 995-7858,france,2020-06-21,,97.0,6130.88,churn newsletter vip,1,0,0,0
+130,19,C-462,evie,beier,evie.beier60@example.org,(381) 725-2932,germany,,,57.0,6780.72,vip,0,0,0,1
+131,17,C-963,allan,pacocha,allan.pacocha91@example.com,(817) 565-0808,france,,,64.0,5303.06,vip,1,0,0,0
+132,7,C-519,lorenzo,rohan,lorenzo.rohan26@example.net,(248) 798-3063,germany,,,78.0,2103.43,news-letter,1,0,0,0
+133,10,C-017,danika,langworth,danika_langworth@example.net,,germany,,,47.0,8256.65,lead newsletter partner,1,0,0,0
+134,19,C-388,turner,grant,turner.grant12@example.com,(354) 645-2897,united states,,,64.0,6743.23,vip,1,0,0,0
+135,21,C-170,opal,lowe,opal_lowe20@example.net,(988) 785-9047,france,,,107.0,6615.51,churned vip,0,0,1,0
+136,13,C-226,vernice,considine,vernice_considine89@example.org,(396) 864-3571,united states,,,64.0,6481.02,newsletter churned,0,0,0,1
+137,19,C-240,zachery,borer,zachery_borer37@example.com,,germany,,,96.0,5678.03,b2b,1,0,0,0
+138,18,C-380,darwin,schmidt,darwin.schmidt@example.net,(260) 927-6932,france,,,106.0,498.33,lead b2b,0,0,0,1
+139,22,C-852,kiana,hermann,kiana_hermann@example.com,(547) 688-5069,france,,,60.0,7690.65,vip,0,0,0,1
+140,6,C-794,alayna,hettinger,alayna_hettinger@example.net,(952) 608-3416,germany,,,43.0,8939.45,churned wholesale,1,0,0,0
+141,23,C-499,melvin,,,(510) 753-9512,france,,,44.0,6061.06,newsletter churn,1,0,0,0
+142,15,C-811,sara,wehner,sara.wehner89@example.com,,germany,,,64.0,5301.29,do-not-call prospect partner,0,0,0,1
+143,14,C-439,skyla,hartmann,,(683) 940-5965,france,,,73.0,610.17,prospect wholesale,1,0,0,0
+144,21,C-728,josephine,miller,josephine_miller10@example.net,(551) 915-0763,united states,,2021-10-30,10.0,7425.56,dnc churn,0,0,0,1
+145,9,C-903,,schumm,,,united states,,,35.0,3210.88,dnc do-not-call newsletter,0,0,0,1
+146,17,C-694,wilhelmine,veum,wilhelmine_veum0@example.org,,united states,,,64.0,488.31,lead news-letter,0,0,0,1
+147,1,C-461,earnest,bednar,earnest_bednar@example.net,(335) 204-1361,united states,,,62.0,7978.22,do-not-call b2b,0,0,1,0
+148,21,C-354,,effertz,,(801) 652-0193,united states,,,95.0,6151.41,churned,0,0,0,1
+149,22,C-470,,okuneva,,,germany,,,99.0,4860.21,partner,1,0,0,0
+150,19,C-286,triston,huel,triston_huel@example.org,(841) 274-2689,france,,,64.0,9398.21,churned b2b dnc,1,0,0,0
+151,4,C-928,isabelle,schultz,,(338) 304-0903,germany,,,64.0,832.85,do-not-call churned,1,0,0,0
+152,8,C-510,,paucek,,,germany,,,64.0,1284.94,do-not-call dnc,0,0,1,0
+153,11,C-371,einar,senger,einar_senger@example.org,(917) 690-5335,united states,,,14.0,9338.25,dnc,0,0,1,0
+154,23,C-312,hoyt,nicolas,hoyt_nicolas47@example.com,(901) 367-5211,germany,,,64.0,4289.38,wholesale vip,0,0,0,1
+155,8,C-689,alessia,rath,alessia_rath68@example.net,(758) 319-0434,united states,,,82.0,9425.79,partner newsletter dnc,1,0,0,0
+156,4,C-967,crystal,,,(897) 859-3311,germany,,,37.0,8664.58,newsletter churn,0,0,1,0
+157,16,C-559,branson,,,(705) 394-7367,france,,,111.0,3055.88,news-letter,0,1,0,0
+158,20,C-890,evan,robel-kling,evan_robel-kling@example.net,(262) 777-5550,germany,,,7.0,5568.85,b2b news-letter,0,0,0,1
+159,16,C-185,alessandra,terry,alessandra.terry86@example.com,(525) 466-9552,united states,,,40.0,5585.45,wholesale,0,0,1,0
+160,6,C-655,lori,berge,lori.berge86@example.org,(783) 517-3741,germany,,,82.0,1234.85,newsletter vip,1,0,0,0
+161,2,C-744,,rutherford,,(453) 739-8707,united states,,,64.0,6740.25,news-letter lead,1,0,0,0
+162,14,C-763,melody,,,,france,,,77.0,2016.03,wholesale dnc vip,0,0,0,1
+163,20,C-586,adrain,runte,adrain_runte84@example.net,(445) 307-3481,france,,,50.0,6401.33,dnc,0,0,1,0
+164,21,C-269,michel,feil,michel_feil@example.com,(295) 599-3617,germany,,,83.0,106.97,do-not-call news-letter partner,0,0,0,1
+165,2,C-436,kenton,corwin,kenton.corwin@example.net,,united states,,,70.0,5371.47,partner b2b news-letter,0,0,1,0
+166,20,C-402,esta,klocko,esta_klocko96@example.org,(775) 468-9039,united states,,,41.0,9215.61,lead,1,0,0,0
+167,23,C-461,ariane,,,(768) 352-4696,united states,,,54.0,9367.58,wholesale vip,1,0,0,0
+168,1,C-415,bertrand,graham-grant,bertrand.graham-grant14@example.net,(585) 269-4529,france,,,64.0,5000.04,churned,0,0,1,0
+169,5,C-830,camilla,o'connell,camilla_oconnell@example.net,(337) 538-9799,france,,,36.0,367.41,churned churn prospect,0,0,0,1
+170,10,C-136,jeremiah,walter,jeremiah.walter75@example.com,(593) 708-3329,united states,,,6.0,9111.94,do-not-call,0,0,0,1
+171,8,C-479,lyle,,,(289) 610-9331,germany,,,104.0,5375.23,news-letter,0,1,0,0
+172,11,C-902,harley,,,(870) 305-5113,germany,,2021-07-28,71.0,648.31,churn lead partner,0,0,0,1
+173,9,C-534,tanner,,,(711) 803-8079,germany,,,64.0,9245.93,vip news-letter,1,0,0,0
+174,13,C-929,enoch,koss,enoch_koss@example.com,,united states,,,20.0,9822.63,b2b prospect dnc,0,0,1,0
+175,3,C-126,sally,veum,sally.veum@example.com,(948) 270-0365,germany,,,34.0,7177.53,churned wholesale do-not-call,1,0,0,0
+176,15,C-072,rosalind,ledner,rosalind.ledner@example.net,,united states,,,56.0,8445.46,churn,0,0,0,1
+177,12,C-684,wilber,hackett,wilber.hackett27@example.org,(315) 880-9329,germany,,,74.0,3857.87,partner,0,0,0,1
+178,8,C-240,ivory,runte,,(885) 962-5171,united states,,,64.0,7551.22,vip partner,1,0,0,0
+179,8,C-845,carl,harris,,(569) 914-4652,united states,,,87.0,4569.75,partner,0,0,1,0
+180,20,C-133,aliya,dietrich,aliya_dietrich71@example.org,,germany,,,40.0,4554.51,prospect,1,0,0,0
+181,8,C-525,paul,,,(248) 956-3152,united states,,,64.0,3502.57,lead news-letter wholesale,1,0,0,0
+182,19,C-808,landen,grant,landen.grant64@example.com,(801) 897-7942,germany,,,62.0,2169.37,lead news-letter b2b,0,0,1,0
+183,12,C-375,,casper,,(663) 240-8186,france,,,85.0,4102.08,vip,1,0,0,0
+184,9,C-690,adele,goyette,adele.goyette65@example.com,(960) 396-2730,united states,,,67.0,9260.88,wholesale,0,0,1,0
+185,5,C-605,alejandro,franey,alejandro.franey@example.org,(335) 914-6314,united states,,,26.0,1122.22,prospect,0,0,1,0
+186,22,C-662,delta,,,(693) 342-2429,germany,,,64.0,94.31,news-letter,1,0,0,0
+187,4,C-555,gavin,gislason,gavin.gislason@example.net,(907) 574-8058,united states,,,69.0,5206.56,dnc,1,0,0,0
+188,4,C-093,dameon,,,(712) 742-5964,united states,,,46.0,5685.69,wholesale partner,0,0,1,0
+189,13,C-425,ellie,greenfelder,ellie_greenfelder@example.org,(728) 705-8361,germany,,,66.0,4855.96,dnc partner b2b,0,0,1,0
+190,6,C-165,mercedes,hickle,mercedes_hickle48@example.com,(932) 267-6983,france,,2027-04-29,104.0,7714.11,b2b vip,1,0,0,0
+191,14,C-206,junius,trantow,junius_trantow93@example.net,,germany,,,20.0,8513.96,b2b,1,0,0,0
+192,22,C-847,danika,dietrich,danika_dietrich@example.net,(693) 881-3490,france,,,103.0,6851.37,wholesale,1,0,0,0
+193,19,C-909,micah,schuster,micah.schuster83@example.net,(338) 771-3863,germany,,,64.0,1550.72,b2b vip wholesale,0,0,1,0
+194,20,C-488,danyka,heidenreich,danyka.heidenreich92@example.com,,united states,,,99.0,8075.41,newsletter partner,1,0,0,0
+195,16,C-993,jadyn,,,(917) 239-4323,germany,,,64.0,1617.24,do-not-call churned dnc,1,0,0,0
+196,11,C-940,gerhard,donnelly,gerhard_donnelly@example.org,(879) 317-4541,united states,,,66.0,1278.91,do-not-call newsletter,1,0,0,0
+197,20,C-859,noelia,rosenbaum,noelia.rosenbaum@example.com,(964) 969-7774,germany,,,110.0,6061.42,newsletter,1,0,0,0
+198,20,C-784,daron,cruickshank,daron_cruickshank68@example.org,,united states,,,98.0,9520.68,prospect churned,1,0,0,0
+199,20,C-108,colleen,donnelly,colleen.donnelly37@example.com,(762) 940-1220,united states,,,111.0,410.3,news-letter,0,0,0,1
+200,24,C-085,viviane,,,,united states,,,64.0,3889.23,news-letter partner do-not-call,1,0,0,0
+201,24,C-497,darrell,lehner,darrell_lehner38@example.org,(304) 944-5973,germany,,,13.0,1812.77,partner,1,0,0,0
+202,16,C-767,alexandra,leffler,alexandra.leffler@example.net,,united states,,,71.0,5239.87,vip churned,1,0,0,0
+203,3,C-177,milan,,,(689) 324-1102,france,,,64.0,659.52,prospect,0,0,0,1
+204,10,C-010,wyatt,farrell,wyatt.farrell@example.org,(945) 523-1914,united states,,,38.0,3815.69,churned partner churn,1,0,0,0
+205,21,C-745,herbert,kreiger,herbert_kreiger@example.org,(389) 657-8140,united states,,,26.0,8392.62,b2b vip,1,0,0,0
+206,3,C-125,kylie,schinner,kylie_schinner8@example.net,(733) 289-7185,united states,,,71.0,7609.28,vip lead churn,1,0,0,0
+207,15,C-293,cordie,treutel-frami,cordie_treutel-frami@example.com,(990) 351-0795,germany,,,50.0,3352.04,lead newsletter partner,0,1,0,0
+208,12,C-577,chandler,mann,chandler_mann17@example.net,(714) 439-4986,france,,,90.0,2257.72,partner prospect b2b,0,0,0,1
+209,5,C-927,demarcus,sporer,demarcus.sporer@example.org,(486) 700-1560,germany,,,68.0,2539.77,b2b newsletter prospect,1,0,0,0
+210,22,C-821,jayson,wilkinson,jayson_wilkinson54@example.com,(746) 590-0834,united states,,,64.0,1104.59,dnc,1,0,0,0
+211,5,C-942,patience,medhurst,patience.medhurst@example.com,(607) 646-5397,france,,,64.0,7443.61,vip,1,0,0,0
+212,23,C-646,quinten,ruecker,quinten.ruecker@example.com,(837) 679-5597,france,,,113.0,5968.96,newsletter churned,1,0,0,0
+213,9,C-801,fermin,fadel,fermin.fadel@example.net,,united states,,,64.0,793.52,newsletter,1,0,0,0
+214,8,C-662,cynthia,,,(256) 478-0896,france,,,88.0,7129.82,prospect lead,1,0,0,0
+215,13,C-050,freddie,hermiston,freddie_hermiston@example.org,(855) 942-7279,united states,,,110.0,3432.48,lead vip churned,1,0,0,0
+216,22,C-434,agnes,romaguera,agnes_romaguera@example.com,,germany,,,15.0,6591.12,wholesale dnc partner,0,0,0,1
+217,6,C-399,dorcas,,,(802) 719-7661,france,,,27.0,2295.78,lead dnc newsletter,1,0,0,0
+218,6,C-878,cedric,,,(888) 719-4591,germany,,,27.0,2649.77,newsletter,1,0,0,0
+219,7,C-785,percival,ullrich,percival_ullrich32@example.org,(385) 469-2783,united states,,,63.0,274.65,partner vip,1,0,0,0
+220,2,C-084,brandi,klein,brandi_klein22@example.net,(826) 916-1926,germany,,,104.0,437.38,dnc newsletter prospect,1,0,0,0
+221,21,C-034,chauncey,auer-kemmer,chauncey.auer-kemmer33@example.com,(372) 693-3944,united states,,,64.0,2450.35,wholesale,1,0,0,0
+222,17,C-738,maida,hettinger,maida.hettinger15@example.net,(534) 226-0754,france,2000-01-09,2024-09-01,52.0,926.18,newsletter,0,0,0,1
+223,5,C-540,mitchel,padberg-pollich,mitchel.padberg-pollich@example.net,(748) 926-1533,united states,,,37.0,5637.08,newsletter,1,0,0,0
+224,13,C-457,garrick,boyer,garrick_boyer@example.net,(749) 252-5158,germany,,,44.0,0.42,churn news-letter vip,0,0,0,1
+225,13,C-211,marcelo,harber,marcelo.harber@example.com,,germany,,,86.0,2292.56,churn newsletter,1,0,0,0
+226,24,C-559,litzy,aufderhar,litzy.aufderhar21@example.org,(262) 749-0205,france,,,7.0,1241.07,do-not-call,0,0,1,0
+227,5,C-952,kylie,wilderman,kylie_wilderman@example.org,(523) 482-9318,germany,,,69.0,1599.06,dnc newsletter,1,0,0,0
+228,8,C-667,elisabeth,welch,,,france,,,26.0,835.45,lead,1,0,0,0
+229,18,C-591,crawford,gislason,crawford_gislason30@example.com,(283) 308-6377,germany,,,53.0,6513.33,lead churn,1,0,0,0
+230,24,C-740,rossie,schiller,rossie.schiller11@example.com,(298) 478-5897,united states,,,29.0,9125.71,partner,1,0,0,0
+231,13,C-265,delphine,turcotte,delphine.turcotte@example.org,(852) 504-2153,united states,,,18.0,8413.88,wholesale,0,0,0,1
+232,18,C-367,odie,krajcik,odie.krajcik24@example.org,,united states,,,64.0,7909.31,partner prospect,0,0,1,0
+233,8,C-054,nella,conn,nella_conn@example.com,(438) 388-9346,germany,,,22.0,9340.06,news-letter vip churn,1,0,0,0
+234,17,C-833,teri,goodwin,teri_goodwin@example.org,(381) 375-5997,germany,,,107.0,2482.35,do-not-call partner,1,0,0,0
+235,23,C-330,ignatius,jast,ignatius_jast88@example.org,(431) 428-2637,united states,,,114.0,5875.56,newsletter,1,0,0,0
+236,17,C-747,darrin,volkman,darrin_volkman10@example.com,(947) 630-9911,germany,,,34.0,8634.63,churn lead,1,0,0,0
+237,2,C-084,elisha,goyette,elisha_goyette59@example.net,,united states,,,63.0,5638.48,partner do-not-call,0,0,1,0
+238,4,C-529,,vandervort,,(394) 702-9146,united states,,,87.0,245.71,news-letter prospect do-not-call,1,0,0,0
+239,4,C-502,mossie,blanda,mossie.blanda@example.org,(400) 562-0332,united states,,,74.0,3903.31,lead churned,1,0,0,0
+240,8,C-130,efrain,wisoky,efrain_wisoky81@example.org,(347) 790-5941,united states,,,64.0,2646.87,vip partner,1,0,0,0
+241,19,C-902,milton,watsica,milton.watsica48@example.com,(279) 906-8217,germany,,,35.0,9440.22,b2b dnc,0,0,1,0
+242,22,C-752,bradly,maggio,bradly_maggio84@example.com,(800) 928-8962,united states,,,116.0,8570.56,b2b vip news-letter,1,0,0,0
+243,9,C-347,,lesch,,(642) 878-3327,france,,,57.0,6165.24,prospect,0,0,1,0
+244,10,C-547,,pollich,,(295) 987-4924,united states,,2026-04-23,119.0,823.07,prospect,0,0,0,1
+245,1,C-571,jerrod,funk,jerrod_funk98@example.net,(691) 802-0909,united states,,,64.0,9984.54,prospect b2b churn,1,0,0,0
+246,7,C-573,electa,mann,electa.mann@example.com,(376) 759-2968,united states,,,109.0,5178.82,churned,1,0,0,0
+247,20,C-760,harmon,lindgren,harmon_lindgren47@example.org,(619) 452-3500,france,,,64.0,437.16,lead,1,0,0,0
+248,15,C-575,camren,legros,camren_legros98@example.org,(685) 661-8117,france,,,73.0,186.46,churned,1,0,0,0
+249,2,C-714,abbie,sporer,abbie_sporer@example.org,(599) 808-6813,germany,,,9.0,9990.97,dnc do-not-call,1,0,0,0
+250,7,C-400,chauncey,rutherford,,(237) 463-5736,france,,,30.0,6851.64,newsletter wholesale,1,0,0,0
+251,7,C-168,brandon,satterfield,brandon.satterfield@example.net,(973) 614-2622,france,,,11.0,2026.48,churned,1,0,0,0
+252,13,C-607,lorenza,graham,lorenza.graham@example.org,,germany,,,19.0,199.95,do-not-call,0,0,0,1
+253,3,C-280,gussie,bednar,gussie.bednar63@example.org,,germany,,,6.0,215.37,prospect newsletter churned,1,0,0,0
+254,8,C-817,marion,huels,marion.huels5@example.net,(595) 561-0465,germany,,,17.0,2783.59,prospect,0,0,0,1
+255,3,C-124,estel,fadel,,(591) 465-4829,france,,,44.0,1727.39,news-letter wholesale do-not-call,1,0,0,0
+256,22,C-328,dandre,strosin,,(603) 811-4061,united states,,,108.0,946.77,do-not-call,0,0,0,1
+257,14,C-411,nolan,ratke,nolan.ratke52@example.net,(981) 216-1299,germany,,,11.0,3237.57,wholesale,1,0,0,0
+258,23,C-416,mariana,,,(432) 731-6615,germany,,2025-10-14,0.0,2764.39,lead,0,0,0,1
+259,24,C-315,joey,kirlin,joey.kirlin11@example.net,(483) 726-5236,germany,,,40.0,1396.18,partner lead churn,0,0,1,0
+260,6,C-367,samara,nicolas,samara_nicolas@example.com,(863) 733-9949,united states,,,108.0,8098.82,do-not-call churned vip,0,0,0,1
+261,12,C-459,tomasa,homenick,tomasa_homenick@example.com,(503) 470-6889,united states,,,46.0,591.82,news-letter churned,1,0,0,0
+262,18,C-518,isidro,emard,isidro.emard@example.com,(712) 724-3992,united states,,,66.0,1261.32,wholesale,1,0,0,0
+263,8,C-302,lorenza,kozey,lorenza_kozey@example.net,(883) 268-6201,france,,,42.0,6410.48,dnc churn wholesale,1,0,0,0
+264,3,C-047,dianna,sanford,dianna_sanford@example.org,(618) 227-0723,france,,,59.0,8691.71,news-letter prospect,0,0,1,0
+265,9,C-630,werner,bogisich,werner.bogisich81@example.net,(686) 857-4270,france,,,97.0,5498.57,b2b dnc,0,0,1,0
+266,14,C-929,madie,stamm,madie.stamm16@example.net,(377) 827-8887,united states,,,44.0,1718.48,churn b2b,1,0,0,0
+267,6,C-621,rosalyn,trantow,rosalyn_trantow70@example.com,(453) 524-0999,germany,,,33.0,972.63,partner,0,0,1,0
+268,9,C-172,andy,hand,andy.hand4@example.org,(594) 756-8402,germany,,,34.0,401.09,churned lead,1,0,0,0
+269,13,C-055,colby,kerluke,colby_kerluke35@example.net,(516) 914-6668,france,,,17.0,6429.75,lead news-letter,0,0,0,1
+270,21,C-872,carter,,,(876) 209-4826,united states,,,39.0,7367.14,churned churn wholesale,1,0,0,0
+271,7,C-566,lorenzo,raynor,lorenzo.raynor66@example.net,(329) 798-1606,united states,,,18.0,6833.36,do-not-call,1,0,0,0
+272,23,C-867,blaise,romaguera,blaise.romaguera@example.net,(961) 249-9724,germany,,,11.0,25.85,churn do-not-call prospect,0,0,0,1
+273,1,C-580,unique,vonrueden,unique_vonrueden@example.net,(255) 745-5220,united states,2095-06-02,2023-05-02,73.0,8814.54,prospect,1,0,0,0
+274,10,C-108,mozell,metz,mozell.metz51@example.org,,germany,,,58.0,1057.73,do-not-call,1,0,0,0
+275,15,C-221,jude,johns,jude_johns4@example.com,(837) 735-1381,united states,,,88.0,8681.43,partner vip,0,0,1,0
+276,5,C-545,felipa,hackett,felipa.hackett@example.com,(870) 859-6226,germany,,,49.0,4195.44,churn prospect partner,1,0,0,0
+277,18,C-632,emma,gottlieb,emma.gottlieb66@example.org,(204) 917-3714,france,,,4.0,8161.43,wholesale,0,0,0,1
+278,13,C-828,laila,leuschke,,(251) 880-6574,france,,,42.0,4577.92,partner vip do-not-call,1,0,0,0
+279,9,C-716,odie,,,(916) 460-7403,united states,,,108.0,9517.74,wholesale partner,0,0,1,0
+280,14,C-798,carmine,kutch,carmine.kutch99@example.net,(491) 640-0176,united states,,,117.0,7275.31,b2b news-letter prospect,0,0,0,1
+281,8,C-829,kole,schultz,kole_schultz@example.net,(463) 450-1600,germany,,,20.0,553.97,dnc do-not-call,1,0,0,0
+282,4,C-759,trisha,grady,trisha.grady@example.com,(928) 862-8343,germany,,,13.0,8953.47,news-letter newsletter lead,0,0,1,0
+283,6,C-017,kavon,o'hara,,(609) 583-5370,united states,,,70.0,6534.28,b2b newsletter,1,0,0,0
+284,8,C-683,adriel,weber,adriel_weber25@example.com,(368) 480-8580,france,,,68.0,4311.42,b2b churned news-letter,0,0,1,0
+285,1,C-358,everett,reinger,everett_reinger@example.org,,germany,,,99.0,7246.94,wholesale b2b,1,0,0,0
+286,6,C-468,,prosacco-haag,,,germany,,,111.0,9651.23,dnc newsletter,1,0,0,0
+287,5,C-000,pascale,,,(551) 244-8003,france,,,64.0,6499.87,newsletter,1,0,0,0
+288,9,C-234,luther,ryan,luther.ryan@example.org,(369) 607-3157,germany,,,49.0,9796.72,wholesale,0,0,1,0
+289,15,C-210,wilburn,sporer,wilburn.sporer18@example.org,(622) 582-9947,united states,,,47.0,2843.52,churned lead churn,0,0,1,0
+290,23,C-479,peyton,macgyver,,(386) 708-2732,united states,,,64.0,223.09,dnc newsletter,0,0,0,1
+291,23,C-836,leticia,walker,leticia_walker@example.net,(212) 986-8646,united states,,,108.0,9673.85,churned wholesale,1,0,0,0
+292,10,C-232,lilian,cole,,,france,,,34.0,8067.19,b2b do-not-call,1,0,0,0
+293,19,C-048,,hilpert,,(650) 761-2062,united states,,,95.0,2179.36,do-not-call churned b2b,1,0,0,0
+294,16,C-748,elliott,turner,elliott_turner67@example.com,(587) 729-7055,france,,,44.0,5115.67,churn,0,0,0,1
+295,23,C-587,felipa,hills,felipa.hills@example.org,(729) 576-1565,united states,,,23.0,2155.92,vip churned prospect,0,0,1,0
+296,4,C-485,ulises,,,,france,,,4.0,8440.04,churned prospect churn,1,0,0,0
+297,9,C-884,ruth,moen,ruth.moen@example.com,,united states,,,64.0,22.91,churned newsletter,1,0,0,0
+298,2,C-364,lavinia,bins,lavinia_bins@example.net,(666) 721-7356,france,,,59.0,5801.99,vip churned do-not-call,0,0,0,1
+299,1,C-861,blaze,casper,blaze.casper63@example.org,(835) 243-5930,united states,,,46.0,3858.17,churned,1,0,0,0
+300,15,C-736,lauriane,,,(817) 332-3982,united states,,,40.0,2498.76,partner churned vip,1,0,0,0
+301,1,C-896,antonetta,purdy,antonetta_purdy2@example.com,(904) 382-8530,germany,,2025-08-01,48.0,1368.74,wholesale churned,0,0,0,1
+302,24,C-913,alexandrine,mccullough,alexandrine.mccullough75@example.com,(966) 981-4402,united states,,,83.0,729.08,prospect do-not-call,0,1,0,0
+303,8,C-802,keenan,renner,,(510) 508-6568,united states,2070-11-29,,36.0,8055.52,churned,0,0,1,0
+304,15,C-630,ismael,,,(276) 326-7451,germany,,,86.0,4354.92,dnc prospect churned,1,0,0,0
+305,2,C-556,prince,carter,prince.carter@example.org,(765) 855-1710,united states,,,69.0,8021.02,churned newsletter b2b,1,0,0,0
+306,14,C-120,royce,runolfsdottir,royce_runolfsdottir@example.net,(583) 926-5881,united states,,,64.0,2957.97,churn do-not-call,1,0,0,0
+307,10,C-191,mylene,vandervort,,(757) 790-0528,germany,,2029-07-27,24.0,1616.83,news-letter b2b,1,0,0,0
+308,13,C-222,rashad,daniel,rashad.daniel91@example.net,(880) 816-6015,germany,,,82.0,429.17,do-not-call vip churned,0,0,1,0
+309,2,C-740,alayna,runolfsson,,(872) 371-3288,germany,,,79.0,593.65,prospect wholesale,1,0,0,0
+310,13,C-747,savanah,bahringer,savanah.bahringer49@example.com,,france,,,101.0,8745.37,vip dnc churned,1,0,0,0
+311,22,C-497,alycia,farrell,,(504) 836-1193,germany,,,116.0,8994.25,wholesale churned,0,0,0,1
+312,19,C-309,weston,dicki,weston_dicki@example.com,(307) 436-6271,france,,,17.0,622.3,partner b2b,1,0,0,0
+313,12,C-208,,,,(448) 965-7398,united states,,,117.0,3656.72,do-not-call dnc,0,0,1,0
+314,16,C-164,delphia,howe-dooley,delphia.howe-dooley85@example.net,(375) 878-4317,germany,,,78.0,3082.59,prospect news-letter,0,0,1,0
+315,6,C-290,billy,,,(510) 400-2134,germany,,,64.0,566.61,news-letter vip partner,1,0,0,0
+316,14,C-615,brendan,marvin,brendan_marvin@example.com,(633) 404-6490,france,,,111.0,9222.51,do-not-call wholesale,0,0,1,0
+317,2,C-836,estell,stracke,estell.stracke@example.org,(488) 389-3997,united states,,,41.0,6553.41,wholesale do-not-call newsletter,1,0,0,0
+318,19,C-943,,o'connell,,,germany,,,64.0,6143.29,wholesale churn do-not-call,1,0,0,0
+319,3,C-549,graham,,,(574) 563-2851,france,,2022-06-12,78.0,7464.02,lead,1,0,0,0
+320,14,C-613,amiya,stiedemann,,,germany,,2021-11-12,17.0,2161.62,do-not-call churn,1,0,0,0
+321,6,C-958,heloise,bruen,heloise.bruen@example.com,(565) 719-7645,united states,,,33.0,8295.11,partner,1,0,0,0
+322,12,C-373,stevie,wintheiser,stevie.wintheiser83@example.org,(732) 293-7319,united states,,,31.0,8676.85,wholesale,1,0,0,0
+323,4,C-596,domenick,kohler,domenick.kohler94@example.org,(844) 810-6996,germany,,,47.0,688.77,news-letter vip,1,0,0,0
+324,16,C-043,clementina,ledner,clementina.ledner27@example.com,(517) 486-2685,germany,,,64.0,9124.43,churned vip,1,0,0,0
+325,4,C-670,americo,marks,americo.marks@example.com,,united states,,,72.0,9994.37,churn wholesale,1,0,0,0
+326,12,C-172,cortez,will,cortez_will25@example.net,(784) 261-1349,united states,,,75.0,4840.44,prospect b2b,0,0,1,0
+327,9,C-688,arnulfo,howe,,(790) 843-6696,united states,,,30.0,3553.02,newsletter,1,0,0,0
+328,21,C-490,delfina,koelpin,delfina_koelpin@example.com,,united states,,,64.0,4566.87,partner lead news-letter,1,0,0,0
+329,19,C-652,moses,gutkowski,moses_gutkowski40@example.org,(516) 760-9739,united states,,,102.0,811.64,wholesale,1,0,0,0
+330,1,C-191,kareem,marvin,kareem.marvin@example.net,(874) 798-3857,germany,,,106.0,6479.47,churned,0,0,0,1
+331,16,C-924,willa,swift,willa_swift13@example.net,,united states,,,98.0,2780.59,newsletter news-letter dnc,0,0,0,1
+332,19,C-660,bethel,littel,bethel_littel@example.com,,germany,,,114.0,1519.53,prospect lead,0,0,1,0
+333,17,C-780,emery,king,,,france,,2022-02-27,53.0,2765.73,churn partner,0,0,1,0
+334,15,C-193,wesley,walter,wesley_walter69@example.com,(863) 401-2571,france,,,81.0,7217.67,newsletter dnc prospect,0,0,1,0
+335,13,C-027,floy,fritsch,floy.fritsch14@example.net,(651) 262-4391,united states,,,35.0,5064.79,lead wholesale,1,0,0,0
+336,17,C-195,murphy,maggio,,(495) 730-1630,germany,,,76.0,6298.59,wholesale b2b,1,0,0,0
+337,22,C-957,braxton,mertz,braxton_mertz@example.net,(805) 848-6420,germany,,,110.0,1853.83,vip,1,0,0,0
+338,16,C-219,celestine,dach,celestine_dach2@example.net,(840) 900-7626,germany,,,21.0,3449.34,prospect,0,0,0,1
+339,9,C-744,valentine,franecki-ledner,valentine.franecki-ledner2@example.com,(904) 687-7221,united states,,,85.0,177.15,churn prospect newsletter,1,0,0,0
+340,24,C-107,rigoberto,frami,rigoberto_frami80@example.net,(963) 726-1423,germany,,,2.0,5402.01,dnc vip,1,0,0,0
+341,10,C-126,wilbur,schiller,wilbur_schiller48@example.org,,germany,,,71.0,6536.43,vip b2b,0,0,0,1
+342,21,C-124,lee,kessler,lee.kessler@example.org,(575) 972-1974,france,,,72.0,872.39,newsletter,1,0,0,0
+343,16,C-120,precious,swaniawski,precious.swaniawski@example.org,(417) 234-5109,germany,,,109.0,4187.21,b2b dnc vip,0,0,0,1
+344,21,C-627,garnett,berge,,(845) 455-4607,germany,,,108.0,4248.94,churn,0,0,1,0
+345,14,C-356,zane,cassin,zane.cassin@example.net,(726) 918-1083,germany,,,81.0,8240.74,vip news-letter,1,0,0,0
+346,6,C-764,elissa,hilll,elissa_hilll63@example.net,(982) 228-9473,germany,,,48.0,378.15,partner dnc wholesale,1,0,0,0
+347,2,C-842,preston,welch,,,germany,,,21.0,1928.04,newsletter,1,0,0,0
+348,6,C-423,meda,mosciski,meda_mosciski@example.com,,united states,,,64.0,7349.57,lead,1,0,0,0
+349,24,C-130,erika,lang,erika_lang@example.com,(756) 773-3054,germany,,,8.0,5556.54,prospect,0,0,1,0
+350,22,C-651,eliza,muller,,,united states,,,54.0,9102.71,partner,1,0,0,0
+351,5,C-603,christy,bode,christy.bode@example.com,(266) 338-9546,france,,,107.0,7667.41,prospect newsletter vip,1,0,0,0
+352,22,C-486,amani,ernser,amani.ernser0@example.net,,germany,2089-05-18,,112.0,8932.78,wholesale dnc,1,0,0,0
+353,12,C-727,,blanda,,(344) 969-1269,france,,,106.0,347.69,churned dnc do-not-call,1,0,0,0
+354,15,C-967,reymundo,heathcote,reymundo.heathcote@example.net,(414) 277-5239,germany,,,75.0,170.37,wholesale newsletter,1,0,0,0
+355,16,C-463,maximo,bartoletti,,(388) 911-5893,france,,,64.0,9456.91,b2b churned,1,0,0,0
+356,2,C-666,robin,beer,robin_beer@example.net,(636) 566-7347,germany,,,26.0,4198.41,b2b,1,0,0,0
+357,23,C-777,braeden,carter,,(332) 331-3989,france,,,27.0,6154.07,dnc churn newsletter,1,0,0,0
+358,2,C-825,bret,hilll-hills,bret_hilll-hills3@example.org,(447) 415-9310,germany,,,66.0,4669.72,newsletter,0,1,0,0
+359,19,C-128,jarrett,d'amore-pfannerstill,jarrett.damore-pfannerstill@example.net,(800) 692-9990,france,,,64.0,2970.82,prospect news-letter,0,0,0,1
+360,18,C-826,essie,kiehn,essie_kiehn87@example.com,(258) 417-3426,united states,,,94.0,5464.15,vip,0,0,0,1
+361,13,C-749,buddy,beatty,buddy.beatty@example.com,(811) 820-9407,united states,,,12.0,3626.37,churn,1,0,0,0
+362,8,C-394,jada,stark,jada.stark94@example.org,(343) 449-5093,france,,,64.0,11.95,partner churned prospect,0,0,0,1
+363,21,C-512,juwan,gorczany,juwan.gorczany17@example.com,(657) 346-2090,germany,,,64.0,4547.32,partner b2b,0,0,0,1
+364,22,C-273,,gottlieb,,(642) 651-9578,united states,,,106.0,8755.99,news-letter vip,1,0,0,0
+365,4,C-394,d'angelo,zieme,,(369) 513-1189,germany,,,15.0,6442.05,dnc,0,0,1,0
+366,11,C-015,lesley,wuckert,lesley_wuckert@example.com,(703) 661-1529,germany,,,80.0,4784.47,news-letter b2b,1,0,0,0
+367,17,C-251,mamie,emmerich,mamie.emmerich42@example.net,(401) 554-5969,germany,,,64.0,391.85,churn wholesale,1,0,0,0
+368,5,C-391,kenyatta,weissnat,kenyatta.weissnat@example.net,,united states,,,64.0,3167.33,churn b2b vip,1,0,0,0
+369,7,C-446,newton,glover,newton.glover@example.com,(247) 732-1809,united states,,,85.0,8411.96,news-letter,0,0,0,1
+370,11,C-562,walter,willms,walter_willms@example.org,(605) 786-3839,germany,,,64.0,5048.26,news-letter prospect,1,0,0,0
+371,8,C-258,kamren,botsford,kamren.botsford24@example.com,(777) 601-1281,united states,,,64.0,66.52,partner prospect,0,0,0,1
+372,18,C-135,neoma,halvorson,neoma.halvorson17@example.com,(841) 473-7432,france,,,42.0,1845.58,prospect dnc,0,1,0,0
+373,4,C-689,ariane,romaguera,ariane.romaguera86@example.net,(514) 964-1888,germany,,,29.0,6636.76,partner lead,1,0,0,0
+374,20,C-514,lavern,ferry,lavern.ferry@example.org,,france,,,92.0,6407.99,prospect,1,0,0,0
+375,16,C-142,yadira,dickinson,yadira_dickinson70@example.com,(256) 259-0790,united states,,,13.0,2080.97,churn,1,0,0,0
+376,6,C-150,laverna,rau,laverna_rau@example.net,(534) 914-6693,united states,,,106.0,8384.86,churn news-letter prospect,0,0,0,1
+377,10,C-159,donavon,franecki,donavon_franecki@example.net,(394) 230-0094,germany,,,70.0,4118.23,wholesale,0,0,0,1
+378,19,C-900,terrill,reinger,terrill.reinger26@example.net,(869) 563-2312,germany,,,32.0,765.67,prospect lead,0,0,0,1
+379,22,C-209,gage,,,(320) 991-0110,france,,,97.0,7543.88,newsletter wholesale,0,0,1,0
+380,13,C-332,,ebert,,(769) 464-0352,germany,,,37.0,4283.11,dnc churned partner,1,0,0,0
+381,18,C-801,elmer,,,(887) 582-8158,germany,,,71.0,9940.75,do-not-call newsletter b2b,1,0,0,0
+382,13,C-159,,volkman,,(695) 617-8980,france,,,73.0,5879.58,prospect,1,0,0,0
+383,18,C-641,blaze,lockman,blaze_lockman44@example.com,(253) 215-3903,france,,,81.0,3525.37,prospect b2b,0,0,1,0
+384,3,C-121,alta,ziemann,alta_ziemann22@example.com,(441) 660-4578,france,,,17.0,2002.07,partner,1,0,0,0
+385,23,C-395,,,,(235) 373-4205,germany,,,109.0,4612.28,churned churn news-letter,0,0,0,1
+386,19,C-829,aaron,pfannerstill,aaron.pfannerstill@example.com,(624) 516-9850,france,2042-10-27,,64.0,3302.99,do-not-call churn vip,1,0,0,0
+387,7,C-576,victoria,schimmel,victoria.schimmel25@example.net,(226) 997-3582,united states,,,69.0,231.0,lead,1,0,0,0
+388,9,C-236,raven,johnson,raven.johnson@example.com,(812) 299-1411,france,,,41.0,1289.54,churned,1,0,0,0
+389,4,C-703,albertha,hauck,albertha_hauck15@example.org,,france,,,99.0,772.2,lead news-letter,1,0,0,0
+390,9,C-787,karson,becker,karson.becker@example.net,(814) 503-1239,united states,,,120.0,7181.76,prospect,1,0,0,0
+391,24,C-770,sergio,flatley,sergio_flatley86@example.org,(453) 548-2161,united states,,,69.0,2832.31,vip partner,1,0,0,0
+392,1,C-045,zachariah,ledner,zachariah.ledner37@example.org,(762) 383-7977,united states,,,119.0,3600.69,lead,1,0,0,0
+393,24,C-722,adell,kub,adell_kub@example.net,(881) 947-9803,united states,,,76.0,2575.47,churn news-letter,1,0,0,0
+394,7,C-449,chelsea,lowe,chelsea_lowe20@example.org,(306) 389-1769,united states,,,118.0,9992.51,newsletter partner,0,0,1,0
+395,3,C-958,,kilback,,(312) 448-3539,united states,,,64.0,3803.46,newsletter news-letter,0,1,0,0
+396,22,C-813,theodora,white-hauck,theodora.white-hauck@example.com,(511) 981-6391,united states,,,37.0,7080.12,wholesale,1,0,0,0
+397,20,C-871,alexzander,sipes,alexzander.sipes50@example.net,,germany,,,72.0,5848.75,prospect wholesale do-not-call,1,0,0,0
+398,14,C-732,chauncey,wintheiser,chauncey.wintheiser89@example.com,(581) 259-1438,united states,,,115.0,4264.48,lead b2b churned,0,0,0,1
+399,1,C-836,meggie,goyette,meggie.goyette@example.com,(565) 894-3100,united states,,,14.0,4929.03,partner wholesale churn,1,0,0,0
+400,20,C-742,tad,ledner,tad_ledner@example.org,(924) 503-6130,united states,,,73.0,4646.05,churned news-letter churn,1,0,0,0
+401,13,C-310,shania,dicki,shania.dicki66@example.org,(816) 987-8206,germany,,,90.0,23.64,lead,1,0,0,0
+402,7,C-130,reinhold,mcclure,reinhold_mcclure@example.org,(827) 394-5706,france,,,96.0,5445.39,b2b news-letter wholesale,1,0,0,0
+403,2,C-938,rashawn,koelpin,rashawn_koelpin@example.org,(766) 764-0201,france,,,22.0,5646.01,dnc vip,0,0,1,0
+404,14,C-118,noble,mayert,noble.mayert93@example.net,(385) 998-8920,united states,,,81.0,9715.95,churn churned,1,0,0,0
+405,18,C-945,rudy,krajcik,rudy.krajcik81@example.com,(500) 708-4295,united states,,,64.0,2544.58,prospect wholesale b2b,1,0,0,0
+406,23,C-198,oleta,turcotte,oleta.turcotte58@example.com,(648) 257-7619,france,,,64.0,8647.83,partner churned,1,0,0,0
+407,3,C-238,andre,wilderman,andre.wilderman@example.com,(682) 841-8342,united states,,,100.0,256.12,news-letter,0,0,0,1
+408,8,C-592,jean,blick,jean.blick@example.net,,germany,,,42.0,3639.46,dnc news-letter prospect,1,0,0,0
+409,1,C-781,jerrell,,,(438) 962-6611,germany,,,5.0,7274.32,do-not-call b2b vip,1,0,0,0
+410,12,C-521,candido,d'amore,candido.damore41@example.net,(552) 687-4746,united states,,,107.0,5009.61,dnc,1,0,0,0
+411,4,C-979,michael,,,(925) 746-2558,france,,,64.0,57.62,prospect lead,1,0,0,0
+412,2,C-942,halle,gerlach,halle_gerlach@example.com,(803) 764-8347,france,,,22.0,509.43,vip dnc do-not-call,1,0,0,0
+413,4,C-123,devonte,jacobs,devonte_jacobs@example.org,(472) 836-2678,germany,,,87.0,6815.59,churn dnc,1,0,0,0
+414,14,C-086,elisa,lockman,elisa_lockman@example.net,(207) 858-8558,united states,,,17.0,4868.75,news-letter b2b churn,1,0,0,0
+415,10,C-257,cale,gerlach,cale_gerlach@example.com,(838) 680-7145,france,,,108.0,9690.04,dnc b2b newsletter,1,0,0,0
+416,10,C-707,maryjane,abbott,maryjane.abbott12@example.org,(969) 630-3759,united states,,,29.0,1991.56,churned partner b2b,0,0,0,1
+417,6,C-035,art,,,(377) 393-9587,united states,,,12.0,3114.22,partner news-letter,0,0,1,0
+418,22,C-036,drew,wunsch,drew.wunsch52@example.com,(998) 596-1217,united states,,,64.0,807.97,news-letter wholesale b2b,0,0,1,0
+419,23,C-795,dayna,stehr,dayna_stehr@example.org,(517) 364-8520,germany,,,15.0,4478.47,partner,0,0,1,0
+420,13,C-162,vivien,,,(788) 576-8109,united states,,,64.0,1085.26,churned churn,1,0,0,0
+421,15,C-963,abner,schuster,abner.schuster@example.net,(563) 956-3547,germany,,,37.0,395.08,partner prospect,1,0,0,0
+422,18,C-697,henderson,,,(346) 955-0805,france,,,6.0,6611.72,news-letter lead,1,0,0,0
+423,16,C-287,abe,terry,abe_terry@example.net,(314) 868-2222,france,,,27.0,3945.75,newsletter,0,0,0,1
+424,7,C-084,dessie,,,(583) 468-4444,united states,,,64.0,7521.09,b2b,0,0,1,0
+425,8,C-961,rey,beer,rey_beer29@example.net,(485) 616-1404,germany,,,64.0,3014.11,prospect news-letter,1,0,0,0
+426,10,C-661,osbaldo,spencer,osbaldo.spencer@example.org,(778) 936-1199,united states,,,72.0,4838.95,churn lead news-letter,1,0,0,0
+427,23,C-922,mark,kuvalis,mark_kuvalis33@example.net,(842) 630-7119,united states,,,64.0,9863.14,b2b partner,0,0,0,1
+428,19,C-839,xander,gerlach,xander_gerlach@example.net,(443) 306-8223,germany,,,64.0,7070.56,news-letter do-not-call,0,0,1,0
+429,20,C-534,patsy,hirthe,patsy.hirthe94@example.org,(947) 542-9952,france,,,22.0,3699.97,news-letter,1,0,0,0
+430,12,C-517,chad,bednar-barton,chad.bednar-barton73@example.com,(497) 675-7631,germany,,,21.0,1440.36,b2b prospect churned,1,0,0,0
+431,13,C-508,garrett,toy,garrett_toy@example.net,(629) 839-1996,france,,,61.0,855.15,do-not-call,0,0,0,1
+432,3,C-574,eleanora,donnelly,eleanora_donnelly@example.com,(556) 624-2229,france,,,17.0,1725.05,newsletter news-letter dnc,0,0,0,1
+433,20,C-541,rodger,kulas,rodger.kulas98@example.org,,france,,2022-11-04,82.0,9589.83,vip news-letter lead,0,0,1,0
+434,3,C-351,larue,ritchie,larue_ritchie@example.com,(413) 805-8544,united states,,,98.0,6244.05,churned partner churn,0,0,1,0
+435,17,C-943,andy,lang,,(293) 666-3884,united states,,,64.0,9396.37,partner prospect,0,0,0,1
+436,7,C-858,angus,ebert,angus.ebert@example.org,(672) 431-3273,united states,,,116.0,4924.62,partner churned vip,0,0,1,0
+437,11,C-907,sheri,stark,sheri_stark@example.org,(755) 754-3662,germany,,,69.0,8316.92,churn,1,0,0,0
+438,3,C-132,xander,,,(386) 412-1795,united states,,,74.0,9169.25,b2b,1,0,0,0
+439,9,C-698,hector,o'reilly,hector_oreilly@example.com,(349) 654-5819,germany,,,57.0,3144.93,wholesale,0,0,0,1
+440,20,C-067,bria,runolfsson,bria_runolfsson@example.org,(339) 427-4626,germany,,,63.0,8216.18,prospect,0,0,1,0
+441,8,C-983,sara,kuvalis,sara_kuvalis@example.org,(661) 297-0711,united states,,,31.0,1685.72,churned dnc wholesale,1,0,0,0
+442,1,C-592,godfrey,o'keefe,godfrey_okeefe@example.net,(979) 250-4960,france,,,15.0,4937.71,lead news-letter,1,0,0,0
+443,20,C-868,lindsey,,,(472) 483-2263,germany,,,84.0,4324.85,churned dnc do-not-call,1,0,0,0
+444,16,C-747,lorraine,,,(496) 824-0282,united states,,,64.0,2761.31,churn partner,0,0,0,1
+445,5,C-067,mariela,gibson,mariela.gibson@example.net,(728) 279-0123,france,,,100.0,4582.48,vip,0,0,0,1
+446,4,C-541,antonietta,,,(599) 602-8404,germany,,,111.0,380.76,wholesale dnc,1,0,0,0
+447,15,C-376,palma,treutel,,(268) 577-9097,france,,,118.0,3912.53,do-not-call partner churned,1,0,0,0
+448,11,C-584,carlie,keeling,carlie_keeling@example.org,(430) 583-6091,united states,,,58.0,8260.96,newsletter do-not-call,1,0,0,0
+449,13,C-407,roxane,pacocha,,(217) 991-5871,germany,,,47.0,9573.34,wholesale newsletter,1,0,0,0
+450,24,C-859,pansy,hamill,pansy.hamill95@example.com,(646) 232-6877,united states,,,13.0,5390.35,b2b dnc,1,0,0,0
+451,17,C-377,will,cassin,will_cassin88@example.com,(888) 475-9510,united states,,,45.0,4206.62,lead vip,1,0,0,0
+452,4,C-346,camila,gibson,camila_gibson66@example.net,(459) 859-1082,france,,,117.0,3553.92,b2b wholesale news-letter,1,0,0,0
+453,5,C-168,emery,rogahn,emery.rogahn@example.net,(952) 434-2139,france,,,91.0,2198.07,dnc news-letter do-not-call,0,0,0,1
+454,20,C-406,margret,reichert,margret.reichert59@example.com,,united states,,,30.0,7844.47,churn partner,0,0,1,0
+455,14,C-549,florida,moore,florida.moore@example.org,(216) 977-8610,france,,,89.0,2813.08,newsletter,1,0,0,0
+456,4,C-171,andreanne,bruen,andreanne.bruen@example.net,(352) 964-5084,france,,,72.0,5221.16,churn,1,0,0,0
+457,19,C-949,mossie,,,,united states,,,43.0,9318.02,newsletter dnc,1,0,0,0
+458,23,C-253,robin,gutmann,robin.gutmann@example.net,(359) 918-9770,france,,,84.0,7594.49,churned wholesale news-letter,0,0,0,1
+459,23,C-171,,purdy,,(440) 635-0933,germany,,,86.0,3203.06,churn,1,0,0,0
+460,10,C-211,amari,legros,amari_legros97@example.com,,united states,,,73.0,2451.93,churn do-not-call prospect,1,0,0,0
+461,5,C-192,juston,lakin,juston.lakin6@example.org,(917) 523-3571,united states,,,22.0,5984.44,churned,1,0,0,0
+462,17,C-174,david,bayer,david_bayer@example.org,(580) 439-3393,france,,,21.0,238.17,b2b,1,0,0,0
+463,23,C-341,,funk,,(487) 631-8126,germany,,,37.0,8963.43,newsletter wholesale,1,0,0,0
+464,1,C-952,efrain,feest,efrain_feest28@example.net,,united states,,,17.0,3813.25,churn vip partner,0,0,0,1
+465,19,C-733,anabel,klocko,anabel_klocko@example.net,(803) 752-8389,united states,,,8.0,2566.24,b2b,1,0,0,0
+466,23,C-392,reggie,olson,reggie.olson@example.com,(320) 478-5857,germany,,,57.0,1176.16,lead,1,0,0,0
+467,12,C-586,felton,volkman,felton_volkman5@example.com,(435) 325-2217,united states,,,114.0,9093.56,do-not-call,0,0,1,0
+468,19,C-012,vallie,rowe,vallie.rowe28@example.org,(293) 776-3112,germany,,,1.0,8263.23,vip do-not-call,1,0,0,0
+469,5,C-946,camille,thompson,camille_thompson@example.net,(334) 222-4981,germany,,,107.0,2814.29,dnc newsletter,1,0,0,0
+470,7,C-054,jaycee,shields,jaycee.shields@example.org,,united states,,,86.0,422.74,vip dnc churned,1,0,0,0
+471,7,C-795,,smitham,,(228) 796-8064,united states,,,64.0,4937.73,news-letter vip partner,1,0,0,0
+472,10,C-877,terrence,wehner,terrence_wehner@example.org,(830) 715-1635,germany,,,6.0,5527.49,prospect lead,0,0,0,1
+473,5,C-279,telly,johnson,telly_johnson62@example.net,(421) 963-2548,germany,,,117.0,9385.41,partner churn prospect,1,0,0,0
+474,20,C-933,elisa,roob,elisa.roob@example.org,(723) 465-9700,france,,2026-09-06,9.0,9201.67,do-not-call prospect,1,0,0,0
+475,23,C-271,bryan,borer,,(487) 325-5077,france,,2026-08-20,109.0,8407.31,wholesale,1,0,0,0
+476,3,C-631,dorian,rosenbaum,dorian.rosenbaum@example.net,(592) 290-0329,united states,,,14.0,9648.42,news-letter newsletter,0,0,1,0
+477,10,C-958,glen,metz,glen_metz65@example.com,,germany,,,12.0,335.34,lead dnc,1,0,0,0
+478,8,C-651,ulices,,,(793) 453-4874,germany,,,6.0,3696.33,churn,1,0,0,0
+479,22,C-400,dillan,jakubowski,dillan_jakubowski88@example.net,(460) 863-6465,germany,,,36.0,8094.84,vip,1,0,0,0
+480,13,C-357,,keebler,,(963) 367-1259,france,,,82.0,9670.43,b2b,1,0,0,0
+481,9,C-868,douglas,hackett,,(458) 800-4391,germany,,,70.0,2326.47,churned b2b dnc,0,0,1,0
+482,20,C-821,regina,fahey,regina_fahey@example.net,,united states,,,64.0,390.53,vip wholesale,1,0,0,0
+483,2,C-356,mattie,witting,mattie.witting@example.net,(637) 844-5372,united states,,,72.0,2445.16,newsletter news-letter,0,0,1,0
+484,8,C-735,reid,runolfsdottir,reid_runolfsdottir@example.com,(269) 280-3591,united states,,,44.0,4091.18,news-letter vip dnc,1,0,0,0
+485,8,C-879,daphne,breitenberg,daphne_breitenberg60@example.org,(970) 858-5598,germany,,,66.0,937.91,vip prospect lead,1,0,0,0
+486,14,C-220,matteo,ullrich,matteo.ullrich21@example.net,(496) 775-7012,united states,,,64.0,2531.48,news-letter dnc,1,0,0,0
+487,14,C-926,scottie,kihn,scottie.kihn@example.org,(921) 433-9526,united states,2021-06-11,,64.0,96.79,b2b dnc wholesale,1,0,0,0
+488,24,C-924,monroe,franecki,monroe_franecki@example.org,(563) 597-2756,germany,,,58.0,914.49,newsletter prospect,0,0,0,1
+489,4,C-795,adrain,turcotte,adrain.turcotte20@example.org,(452) 726-5333,united states,,,84.0,6848.72,b2b churn,1,0,0,0
+490,15,C-565,fannie,,,(480) 853-0352,united states,,,62.0,1742.14,do-not-call churned newsletter,1,0,0,0
+491,13,C-404,alexanne,koelpin,alexanne_koelpin92@example.org,(472) 807-8744,united states,,,64.0,8747.15,news-letter wholesale churn,1,0,0,0
+492,24,C-459,,torp,,,france,,,64.0,9796.93,partner churned do-not-call,1,0,0,0
+493,9,C-914,sabryna,ruecker,sabryna_ruecker1@example.org,(759) 531-6554,germany,,,76.0,3533.07,churned newsletter dnc,1,0,0,0
+494,23,C-667,antwon,denesik,antwon.denesik57@example.org,(536) 510-3460,germany,,,26.0,9888.72,partner,0,0,1,0
+495,6,C-927,,nitzsche,,(316) 599-5120,germany,,,64.0,6119.63,newsletter lead,1,0,0,0
+496,20,C-322,quinten,beier,quinten_beier@example.com,(225) 585-3272,united states,,,34.0,9955.73,wholesale lead,1,0,0,0
+497,12,C-386,constance,fay,constance.fay@example.org,(232) 977-5730,united states,,,64.0,6098.96,dnc prospect wholesale,0,1,0,0
+498,8,C-370,ova,toy,,(492) 721-5408,germany,,,90.0,1332.91,newsletter dnc,1,0,0,0
+499,9,C-703,eva,heller,eva_heller@example.org,(865) 231-3547,france,,,64.0,4847.83,wholesale lead do-not-call,0,0,0,1
+500,20,C-928,ricky,hayes,ricky_hayes72@example.com,(614) 968-9717,united states,,,101.0,8226.54,vip churned,1,0,0,0
